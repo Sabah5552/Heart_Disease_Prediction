@@ -2,13 +2,13 @@
 
 > Comparing machine-learning models to screen for heart disease, with a focus on **catching patients who have it**.
 
-![Python](https://img.shields.io/badge/Python-3.x-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange) ![Google Colab](https://img.shields.io/badge/Google-Colab-F9AB00) ![Status](https://img.shields.io/badge/status-complete-brightgreen)
+![Python](https://img.shields.io/badge/Python-3.x-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange) ![Google Colab](https://img.shields.io/badge/Google-Colab-F9AB00) ![Supervised Learning](https://img.shields.io/badge/ML-supervised_learning-blueviolet) ![Status](https://img.shields.io/badge/status-complete-brightgreen)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sabah5552/Heart_Disease_Prediction/blob/main/Heart_Disease_Prediction.ipynb)
 
 ## Overview
 
-Heart disease is one of the leading causes of death worldwide, and early screening helps doctors decide who needs further tests. This project trains and compares three classifiers on real clinical data to predict whether a patient has heart disease.
+Heart disease is one of the leading causes of death worldwide, and early screening helps doctors decide who needs further tests. This **supervised learning** project trains and compares three classifiers on labelled clinical data to predict whether a patient has heart disease.
 
 In screening, the costly mistake is **missing a patient who is sick** (a false negative). So besides accuracy, the models were compared on **recall**, precision, F1-score and ROC-AUC.
 
@@ -29,13 +29,17 @@ In screening, the costly mistake is **missing a patient who is sick** (a false n
 
 For a screening tool, this is the right trade-off: a few extra false alarms (6) in exchange for missing very few sick patients (2).
 
+<p align="center">
+  <img src="images/roc_curve.png" alt="ROC curves for Logistic Regression, Random Forest and Decision Tree" width="560">
+</p>
+
 The simplest model beat the more complex ones here, a useful reminder that on small, clean clinical datasets, an interpretable linear model can be the strongest choice.
 
 ### Most important features (Random Forest)
 
 The strongest predictors were **`ca`** (number of major vessels coloured by fluoroscopy), **`thalach`** (maximum heart rate achieved), **`thal`** (thalassemia test result), **`oldpeak`** (exercise-induced ST depression) and **`chol`** (serum cholesterol). These are all clinically recognised indicators of heart disease.
 
-All charts (ROC curves, confusion matrices, feature importance and class distribution) are in the notebook.
+All other charts (confusion matrices, feature importance and class distribution) are in the notebook.
 
 ## Data
 
@@ -79,6 +83,7 @@ The notebook loads the data directly from UCI, so no download is needed.
 |---|---|
 | `Heart_Disease_Prediction.ipynb` | Complete analysis with all outputs and charts |
 | `requirements.txt` | Python libraries needed to run the notebook |
+| `images/` | Figures used in this README |
 | `README.md` | Project documentation |
 
 ## How to Run
